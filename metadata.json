@@ -1,0 +1,6 @@
+{
+  "name": "Headless Shopify Storefront",
+  "description": "High-performance Custom Headless E-Commerce Storefront powered by Shopify Storefront GraphQL API with dynamic catalog, variant picker, instant cart drawer, and live checkout integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
